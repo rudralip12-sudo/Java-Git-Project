@@ -10,10 +10,10 @@ public class EvenOdd {
         System.out.print("Enter a number: ");
         int number = sc.nextInt();
 
-        if (number % 2 == 0) {
-            System.out.println(number + " is Even.");
-        } else {
+        if (number % 2 != 0) {
             System.out.println(number + " is Odd.");
+        } else {
+            System.out.println(number + " is Even.");
         }
 
         sc.close();
